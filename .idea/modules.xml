@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AulaTela/AulaTela.iml" filepath="$PROJECT_DIR$/AulaTela/AulaTela.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AulaTiposPrimitivos/AulaTiposPrimitivos.iml" filepath="$PROJECT_DIR$/AulaTiposPrimitivos/AulaTiposPrimitivos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IdiomaSistema/IdiomaSistema.iml" filepath="$PROJECT_DIR$/IdiomaSistema/IdiomaSistema.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Operadoresaritimeticos/Operadoresaritimeticos.iml" filepath="$PROJECT_DIR$/Operadoresaritimeticos/Operadoresaritimeticos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TamanhoTelaMonitor/TamanhoTelaMonitor.iml" filepath="$PROJECT_DIR$/TamanhoTelaMonitor/TamanhoTelaMonitor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/aula1/aula1.iml" filepath="$PROJECT_DIR$/aula1/aula1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/loianejavacurso/tiposinteiros/aula1cursoloiane.iml" filepath="$PROJECT_DIR$/loianejavacurso/tiposinteiros/aula1cursoloiane.iml" />
+      <module fileurl="file://$PROJECT_DIR$/estruturacondicional/estruturacondicional.iml" filepath="$PROJECT_DIR$/estruturacondicional/estruturacondicional.iml" />
+      <module fileurl="file://$PROJECT_DIR$/estruturacondicionalsimples/estruturacondicionalsimples.iml" filepath="$PROJECT_DIR$/estruturacondicionalsimples/estruturacondicionalsimples.iml" />
+      <module fileurl="file://$PROJECT_DIR$/estudando.iml" filepath="$PROJECT_DIR$/estudando.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exercicios/exercicios.iml" filepath="$PROJECT_DIR$/exercicios/exercicios.iml" />
+      <module fileurl="file://$PROJECT_DIR$/loianejavacurso/loianejavacurso.iml" filepath="$PROJECT_DIR$/loianejavacurso/loianejavacurso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/operadoresLogicos/operadoresLogicos.iml" filepath="$PROJECT_DIR$/operadoresLogicos/operadoresLogicos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/opetadorternatrio/opetadorternatrio.iml" filepath="$PROJECT_DIR$/opetadorternatrio/opetadorternatrio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/relogio/testecronometro.iml" filepath="$PROJECT_DIR$/relogio/testecronometro.iml" />
+    </modules>
+  </component>
+</project>
